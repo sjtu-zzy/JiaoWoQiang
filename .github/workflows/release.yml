@@ -37,7 +37,7 @@ jobs:
         run: npm run typecheck
 
       - name: Build and package Windows executables
-        run: npm run dist:win
+        run: npm run dist:win -- --publish never
 
       - name: Upload release assets
         shell: pwsh
