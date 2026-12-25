@@ -1,0 +1,29 @@
+appId: com.sjtu.jiaowoqiang
+productName: JiaoWoQiang
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - assets/**/*
+  - package.json
+asar: true
+win:
+  icon: assets/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: JiaoWoQiang-${version}-${arch}.${ext}
+nsis:
+  artifactName: JiaoWoQiang-${version}-${arch}-setup.${ext}
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 交我抢
+portable:
+  artifactName: JiaoWoQiang-${version}-portable.${ext}
